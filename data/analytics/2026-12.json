@@ -1,0 +1,25 @@
+{
+  "month": "2026-12",
+  "updatedAt": "2026-12-08T08:48:27.128Z",
+  "days": {
+    "2026-12-08": {
+      "__page__:/": {
+        "google": {
+          "human": 2,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 2,
+          "referrers": {
+            "aistudio.google.com": 2
+          }
+        }
+      }
+    }
+  },
+  "dayTotals": {
+    "2026-12-08": {
+      "humanUniqueVisitors": 2,
+      "botUniqueVisitors": 0
+    }
+  }
+}
